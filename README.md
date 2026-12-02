@@ -117,22 +117,20 @@
 <p align="center"><i>Repository metrics will appear after the first <b>Update repository showcase</b> workflow run.</i></p>
 <!-- REPOSITORY_PULSE_END -->✨ Project spotlight · Fresh builds and experiments
 <p align="center"><sub>Recently pushed original repositories are featured first. Each card is a mini project brief with its stack, activity, and a direct link to the source.</sub></p><!-- FEATURED_REPOSITORIES_START -->
-_5 public repositories · sorted by recently updated_
+_4 public repositories · sorted by recently updated_
 
 | Repository | Description | Language | Stars · Forks | Updated |
 |---|---|---|---:|---|
-| [proposal](https://github.com/Anindya2007/proposal) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-11-29 |
 | [Rydora_AP_2026](https://github.com/Anindya2007/Rydora_AP_2026) | No description provided. | JavaScript | ★ 0 · 🍴 3 | 2026-11-24 |
 | [Namoh](https://github.com/Anindya2007/Namoh) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-11-04 |
 | [Gallery](https://github.com/Anindya2007/Gallery) | This is a gallery version of pinrest using react.js | JavaScript | ★ 0 · 🍴 0 | 2026-04-23 |
 | [Weather-tracker](https://github.com/Anindya2007/Weather-tracker) | This is a weather telling platform which takes city name and tell about its weather. | CSS | ★ 0 · 🍴 0 | 2026-04-23 |
 <!-- FEATURED_REPOSITORIES_END -->🗂️ The repository wall · Everything I've made public
 <p align="center"><sub>The full repository wall includes original builds and public forks. Cards are generated from GitHub metadata and link directly to the matching repository — no raw image tabs.</sub></p><!-- ALL_REPOSITORIES_START -->
-_14 public repositories · sorted by recently updated_
+_13 public repositories · sorted by recently updated_
 
 | Repository | Description | Language | Stars · Forks | Updated |
 |---|---|---|---:|---|
-| [proposal](https://github.com/Anindya2007/proposal) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-11-29 |
 | [Rydora_AP_2026](https://github.com/Anindya2007/Rydora_AP_2026) | No description provided. | JavaScript | ★ 0 · 🍴 3 | 2026-11-24 |
 | [DE_Project_2026](https://github.com/Anindya2007/DE_Project_2026) _(fork)_ | No description provided. | PLpgSQL | ★ 0 · 🍴 0 | 2026-11-18 |
 | [TalentX](https://github.com/Anindya2007/TalentX) _(fork)_ | No description provided. | — | ★ 0 · 🍴 0 | 2026-11-11 |
