@@ -121,7 +121,7 @@ _6 public repositories · sorted by recently updated_
 
 | Repository | Description | Language | Stars · Forks | Updated |
 |---|---|---|---:|---|
-| [Approve-Desk](https://github.com/Anindya2007/Approve-Desk) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-12-17 |
+| [Approve-Desk](https://github.com/Anindya2007/Approve-Desk) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-12-18 |
 | [PaisaFlow](https://github.com/Anindya2007/PaisaFlow) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-12-15 |
 | [Rydora_AP_2026](https://github.com/Anindya2007/Rydora_AP_2026) | No description provided. | JavaScript | ★ 0 · 🍴 3 | 2026-11-24 |
 | [Namoh](https://github.com/Anindya2007/Namoh) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-11-04 |
@@ -133,7 +133,7 @@ _14 public repositories · sorted by recently updated_
 
 | Repository | Description | Language | Stars · Forks | Updated |
 |---|---|---|---:|---|
-| [Approve-Desk](https://github.com/Anindya2007/Approve-Desk) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-12-17 |
+| [Approve-Desk](https://github.com/Anindya2007/Approve-Desk) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-12-18 |
 | [PaisaFlow](https://github.com/Anindya2007/PaisaFlow) | No description provided. | TypeScript | ★ 0 · 🍴 0 | 2026-12-15 |
 | [Rydora_AP_2026](https://github.com/Anindya2007/Rydora_AP_2026) | No description provided. | JavaScript | ★ 0 · 🍴 3 | 2026-11-24 |
 | [TalentX](https://github.com/Anindya2007/TalentX) _(fork)_ | No description provided. | — | ★ 0 · 🍴 0 | 2026-11-11 |
